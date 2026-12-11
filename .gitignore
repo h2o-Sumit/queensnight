@@ -1,0 +1,7 @@
+# Local snapshots of previous event websites
+backup/
+backup-pre-*/
+
+# Operating-system clutter
+Thumbs.db
+.DS_Store
